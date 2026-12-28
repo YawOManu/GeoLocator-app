@@ -1,169 +1,70 @@
-# 🌍 Update GeoLocator documentation for v1.0 beta
+# 🌍 GeoLocator
 
 ### Multi-Location Geographic Midpoint Finder
 
 **Developed by Yaw Owusu-Manu**
 
-GeoLocator is a Python desktop application designed to help users
-find an approximate common geographic point between multiple locations.
+GeoLocator is a Python desktop application designed to help users find an approximate common geographic point between multiple locations.
 
-Users can enter two or more addresses, retrieve geographic coordinates,
-and calculate a central point based on the entered locations.
+Users can enter two or more addresses, retrieve geographic coordinates, and calculate a central point based on their entered locations.
 
-The application features a black-and-neon-green graphical interface
-inspired by classic computer terminals.
+The application features a retro-inspired black-and-neon-green graphical interface.
 
 ---
 
 ## 🚀 Features
 
-- Interactive desktop GUI built with Tkinter
-- Multiple address input fields
-- Add and remove locations dynamically
-- Scrollable location list
-- Address-to-coordinate conversion
-- Latitude and longitude display
-- Geographic midpoint calculation
-- Animated neon-green loading indicator
-- Background processing during location searches
-- Clear All functionality
-- Error handling for unsuccessful searches
+- 🖥️ Interactive desktop GUI built with Tkinter
+- 📍 Multiple address input fields
+- ➕ Add additional locations dynamically
+- ➖ Remove individual locations
+- 📜 Scrollable location list
+- 🌍 Address-to-coordinate conversion
+- 🧭 Latitude and longitude display
+- 🎯 Approximate geographic midpoint calculation
+- 🔄 Animated neon-green loading indicator
+- ⚡ Background processing during location searches
+- 🧹 Clear All functionality
+- ⚠️ Error handling for unsuccessful searches
 
 ---
 
-## 🛠️ Technologies Used
+## 📸 Application Screenshots
 
-| Technology | Purpose |
-|------------|---------|
-| Python | Application development |
-| Tkinter | Graphical user interface |
-| Geopy | Geographic coordinate lookup |
-| Nominatim | OpenStreetMap geocoding service |
-| Threading | Background processing |
-| Queue | Communication between background processing and GUI |
+### 1. Main Application Interface
 
----
+GeoLocator features a black-and-neon-green desktop interface with multiple address fields, a scrollable location list, and controls for managing locations.
 
-## 📋 Requirements
+![GeoLocator Main Interface](Screenshot%202026-12-27%20205629.png)
 
-- Python 3.10 or newer recommended
-- Internet connection
-- Geopy Python package
-- Tkinter support
+### 2. Location Scanning
 
----
+An animated neon-green loading indicator provides visual feedback while GeoLocator processes location searches.
 
-## 💻 Installation
+![GeoLocator Loading Animation](Screenshot%202026-12-27%20205818.png)
 
-### 1. Download the project
+### 3. Completed Location Search
 
-Download the repository as a ZIP file from GitHub and extract it.
+GeoLocator displays resolved addresses and geographic coordinates.
 
-Alternatively, clone the repository:
+This example demonstrates searches for:
 
-    git clone https://github.com/YawOManu/GeoLocator-app.git
+- Norfolk, Virginia
+- Bronx, New York
+- Columbus, Ohio
 
-### 2. Install dependencies
+![GeoLocator Completed Search](Screenshot%202026-12-27%20210615.png)
 
-Open a terminal in the project folder and run:
+### 4. Geographic Midpoint Results
 
-    python -m pip install geopy
+GeoLocator calculates an approximate common geographic point using valid location coordinates.
 
-### 3. Launch GeoLocator
+**Example results:**
 
-Run:
+- Latitude: 39.219427
+- Longitude: -77.723085
+- Valid locations: 3
 
-    python geolocator_gui.py
+![GeoLocator Geographic Midpoint](Screenshot%202026-12-27%20210256.png)
 
-A desktop window should open.
-
----
-
-## 📍 How to Use
-
-1. Launch GeoLocator.
-2. Enter at least two locations.
-3. Click "+ ADD ANOTHER LOCATION" to enter additional addresses.
-4. Click "FIND MIDDLE POINT".
-5. Wait while GeoLocator retrieves geographic coordinates.
-6. Review the coordinates and calculated common geographic point.
-7. Use "REMOVE" to delete individual location fields.
-8. Use "CLEAR ALL" to reset the application.
-
----
-
-## 🧮 How the Midpoint Is Calculated
-
-GeoLocator retrieves latitude and longitude coordinates for each
-successfully resolved location.
-
-It then calculates the arithmetic average of the valid coordinates.
-
-Average Latitude = Sum of Latitudes / Number of Valid Locations
-
-Average Longitude = Sum of Longitudes / Number of Valid Locations
-
-The resulting coordinates represent an approximate geographic
-central point.
-
-**Important:** This calculation does not account for driving
-distances, public transportation, geographic obstacles, or travel time.
-
-The calculated point may not be an accessible meeting location.
-
----
-
-## 🔒 Privacy and Usage
-
-GeoLocator sends entered addresses to the Nominatim geocoding service
-to retrieve coordinates.
-
-Users should avoid entering sensitive or private location information.
-
-The application uses request rate limiting to reduce the frequency
-of requests to the public geocoding service.
-
----
-
-## 🔮 Future Improvements
-
-Planned enhancements include:
-
-- Interactive map visualization
-- Nearby meeting-place suggestions
-- Travel-distance comparisons
-- Improved location search accuracy
-- CSV export from the graphical interface
-- Windows executable packaging
-- Additional interface customization
-
-These features are planned and are not yet implemented.
-
----
-
-## 👨‍💻 Developer
-
-**Yaw Owusu-Manu**
-
-IT Support & Cybersecurity Professional
-
-CompTIA Security+ Certified
-
-GitHub: https://github.com/YawOManu
-
----
-
-## 📌 Project Status
-
-**Development Stage: Functional Prototype**
-
-GeoLocator is an evolving Python application.
-
-Current development focuses on improving usability,
-location processing, and the graphical interface.
-
----
-
-## 📄 License
-
-No license has been selected yet.
+**Important:** The geographic midpoint is an arithmetic average of coordinates. It does not account for driving distances, public transportation, accessibility, or geographic obstacles
