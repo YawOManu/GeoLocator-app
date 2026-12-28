@@ -1,4 +1,4 @@
-# 🌍 GeoLocator
+# 🌍 Update GeoLocator documentation for v1.0 beta
 
 ### Multi-Location Geographic Midpoint Finder
 
