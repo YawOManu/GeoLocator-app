@@ -34,7 +34,11 @@ The application features a retro-inspired black-and-neon-green graphical interfa
 ### 1. Main Application Interface
 
 GeoLocator features a black-and-neon-green desktop interface with multiple address fields, a scrollable location list, and controls for managing locations.
+## 🎬 GeoLocator Demo
 
+Watch GeoLocator progress from its ready state through location scanning to completed coordinate results.
+
+![GeoLocator Demo](GeoDemo created from application screenshots.*
 ![GeoLocator Main Interface](Screenshot%202026-12-27%20205629.png)
 
 ### 2. Location Scanning
